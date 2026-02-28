@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Frontiers — Thought leadership on AI, engineering education, and human-AI collaboration by Taiwo Feyijimi, Ph.D. Candidate at the University of Georgia.">
+    <meta name="keywords" content="AI, Artificial Intelligence, Engineering Education, Machine Learning, ChatGPT, Human-AI Collaboration, Taiwo Feyijimi, Thought Leadership">
+    <meta name="author" content="Taiwo Feyijimi">
+    <meta property="og:title" content="AI Frontiers | Taiwo Feyijimi">
+    <meta property="og:description" content="Research-backed insights on AI strategy, engineering education, and human-AI collaboration.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/og-image.png">
+    <title>AI Frontiers | Taiwo Feyijimi — Research · Strategy · Impact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">AI Frontiers</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">⬡</span>
+                <span class="logo-text">AI <strong>Frontiers</strong></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#insights">Insights</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Connect</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://www.linkedin.com/in/taiwo-feyijimi" target="_blank" class="nav-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/tiamole" target="_blank" class="nav-social" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://tiamole.github.io" target="_blank" class="btn btn-nav">View CV</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Peer-Reviewed Research · Published Scholar · AI Strategist
+            </div>
+            <h1 class="hero-title">
+                Where <span class="gradient-text">Artificial Intelligence</span><br>
+                Meets Human <span class="gradient-text-alt">Expertise</span>
+            </h1>
+            <p class="hero-subtitle">
+                Research-backed insights on AI strategy, engineering education, and human-AI collaboration
+                — by <strong>Taiwo Feyijimi</strong>, Ph.D. Candidate at the University of Georgia.
+            </p>
+            <div class="hero-cta">
+                <a href="#research" class="btn btn-primary">
+                    <i class="fas fa-microscope"></i> Explore Research
+                </a>
+                <a href="#insights" class="btn btn-glass">
+                    <i class="fas fa-lightbulb"></i> Read Insights
+                </a>
+            </div>
+            <div class="hero-metrics">
+                <div class="metric">
+                    <div class="metric-value" data-target="10">0</div>
+                    <div class="metric-label">Publications</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <div class="metric-value" data-target="30">0</div>
+                    <div class="metric-label">Conference Papers</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <div class="metric-value" data-target="5">0</div>
+                    <div class="metric-label">AI Frameworks</div>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric">
+                    <div class="metric-value" data-target="99" data-suffix="%">0</div>
+                    <div class="metric-label">R² Forecast Accuracy</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about reveal" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-card-stack">
+                        <div class="about-card card-1">
+                            <div class="card-icon"><i class="fas fa-brain"></i></div>
+                            <h4>AI Research</h4>
+                            <p>Pioneering frameworks for human-AI collaboration in professional domains</p>
+                        </div>
+                        <div class="about-card card-2">
+                            <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <h4>Education</h4>
+                            <p>Transforming how engineering students and professionals learn with AI</p>
+                        </div>
+                        <div class="about-card card-3">
+                            <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                            <h4>ML Engineering</h4>
+                            <p>Production-grade ML pipelines with 99%+ accuracy in demand forecasting</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-label">About</div>
+                    <h2 class="section-title">Bridging AI Capability <br>with Human Judgment</h2>
+                    <p class="about-text">
+                        I'm <strong>Taiwo Feyijimi</strong> — a Ph.D. candidate in Engineering Education at the
+                        University of Georgia, a published AI researcher, and a machine learning engineer. My work
+                        sits at the intersection of three critical questions:
+                    </p>
+                    <div class="about-questions">
+                        <div class="question-item">
+                            <span class="q-number">01</span>
+                            <p>How do we build AI systems that <strong>augment</strong> human expertise rather than replace it?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="q-number">02</span>
+                            <p>How do we close the <strong>89.5% awareness → 4.7% adoption</strong> gap in professional AI use?</p>
+                        </div>
+                        <div class="question-item">
+                            <span class="q-number">03</span>
+                            <p>How do we ensure AI governance evolves <strong>alongside</strong> technical capability?</p>
+                        </div>
+                    </div>
+                    <div class="about-links">
+                        <a href="https://tiamole.github.io" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-user"></i> Full CV &amp; Portfolio
+                        </a>
+                        <a href="https://www.linkedin.com/in/taiwo-feyijimi" target="_blank" class="btn btn-outline">
+                            <i class="fab fa-linkedin-in"></i> Connect on LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="section research reveal" id="research">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Published Research</div>
+                <h2 class="section-title">Peer-Reviewed <span class="gradient-text">Contributions</span></h2>
+                <p class="section-subtitle">Original frameworks and critical findings published in leading academic venues</p>
+            </div>
+
+            <div class="research-grid">
+                <!-- Paper 1 -->
+                <div class="research-card featured">
+                    <div class="card-badge">MDPI Computers · 2025</div>
+                    <div class="card-badge-type">Journal Article — 41 Pages</div>
+                    <h3>ChatGPT: Expanding Horizons — A Comprehensive Critical Review</h3>
+                    <p class="research-authors">Feyijimi, T.R.; Aliu, J.O.; Oke, A.E.; Aghimien, D.O.</p>
+                    <p class="research-desc">
+                        A sweeping 41-page critical review mapping ChatGPT's capabilities across five professional
+                        domains — Natural Language Understanding, Content Generation, Knowledge Discovery, Education,
+                        and Engineering. Introduces five original conceptual frameworks including the
+                        <strong>Black Box Conundrum</strong>, <strong>Quality–Scalability–Ethics Trilemma</strong>,
+                        and the <strong>Ethical-Technical Co-evolution Imperative</strong>.
+                    </p>
+                    <div class="research-stats">
+                        <div class="stat-chip"><i class="fas fa-layer-group"></i> 5 Domains Analyzed</div>
+                        <div class="stat-chip"><i class="fas fa-project-diagram"></i> 5 Original Frameworks</div>
+                        <div class="stat-chip"><i class="fas fa-chart-bar"></i> Benchmark Data GPT-3.5 → o1</div>
+                    </div>
+                    <div class="research-highlights">
+                        <h4>Key Findings</h4>
+                        <ul>
+                            <li><strong>Black Box Conundrum:</strong> As AI models grow more capable, their internal reasoning becomes less transparent — with direct implications for enterprise trust.</li>
+                            <li><strong>Quality–Scalability–Ethics Trilemma:</strong> Organizations cannot simultaneously maximize AI quality, scale, and ethical governance — forcing explicit trade-off decisions.</li>
+                            <li><strong>RAG Performance:</strong> Retrieval-Augmented Generation boosted domain accuracy from 65% to 88.6%, outperforming even GPT-4's base performance.</li>
+                            <li><strong>Adoption Paradox:</strong> 89.5% awareness vs. 4.7% daily use reveals the gap between knowing about AI and integrating it into professional practice.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Paper 2 -->
+                <div class="research-card">
+                    <div class="card-badge">NCME / AIME-Con · 2025</div>
+                    <div class="card-badge-type">Conference Paper</div>
+                    <h3>The Augmented Measurement Framework (AMF)</h3>
+                    <p class="research-authors">Feyijimi, T.R.; Oyeniran; Apata; Makinde; Adegoke; Ajamobe; Dadzie</p>
+                    <p class="research-desc">
+                        Introduces a proactive conceptual model for human-AI collaboration in educational
+                        assessment. The AMF rejects the replacement narrative — instead proposing that the
+                        most valid assessments emerge from <strong>structured collaboration</strong> between
+                        educator expertise and AI capabilities.
+                    </p>
+                    <div class="research-stats">
+                        <div class="stat-chip"><i class="fas fa-cubes"></i> 4 Core Principles</div>
+                        <div class="stat-chip"><i class="fas fa-columns"></i> 3 Enabling Pillars</div>
+                    </div>
+                    <div class="research-highlights">
+                        <h4>AMF Core Principles</h4>
+                        <ul>
+                            <li><strong>Reciprocal Co-creation:</strong> AI and educators jointly design assessments, each contributing unique capabilities.</li>
+                            <li><strong>Continuous Validity Ecosystem:</strong> Real-time validity monitoring replaces episodic validation.</li>
+                            <li><strong>Explainable Augmentation:</strong> Every AI recommendation comes with transparent, challengeable reasoning.</li>
+                            <li><strong>Pedagogical Resonance:</strong> AI-assisted assessments must align with learning science principles.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- HiRAFE Project -->
+                <div class="research-card">
+                    <div class="card-badge">Cummins AI Impact-A-Thon · 2025</div>
+                    <div class="card-badge-type">ML Engineering Project</div>
+                    <h3>HiRAFE: Hierarchical Reconciled Adaptive Forecast Ensemble</h3>
+                    <p class="research-authors">Feyijimi, T.R. — University of Georgia</p>
+                    <p class="research-desc">
+                        A production-grade machine learning pipeline processing 1.97 million transaction records
+                        across 70,000+ SKUs. Achieves <strong>wMAPE as low as 4.9%</strong> and
+                        <strong>R² &gt; 0.99</strong> using a novel two-tier stacking ensemble with
+                        demand-regime-adaptive sample weighting.
+                    </p>
+                    <div class="research-stats">
+                        <div class="stat-chip"><i class="fas fa-database"></i> 1.97M Records</div>
+                        <div class="stat-chip"><i class="fas fa-bullseye"></i> R² = 0.9978</div>
+                        <div class="stat-chip"><i class="fas fa-clock"></i> &lt;40s Runtime</div>
+                    </div>
+                    <div class="research-highlights">
+                        <h4>Technical Innovations</h4>
+                        <ul>
+                            <li><strong>DRASW:</strong> Demand-Regime-Adaptive Sample Weighting adjusts training emphasis by demand classification.</li>
+                            <li><strong>Expanding-Window Intermittency:</strong> Real-time ADI/CV² tracking detects demand regime transitions.</li>
+                            <li><strong>Cross-Hierarchy Spillover:</strong> Within-division demand share captures substitution effects.</li>
+                            <li><strong>Division-Specific Ensembles:</strong> XGBoost + LightGBM + Ridge → Ridge meta-learner per division.</li>
+                        </ul>
+                    </div>
+                    <a href="https://github.com/tiamole/cummins-demand-forecasting" target="_blank" class="research-link">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insights Section -->
+    <section class="section insights reveal" id="insights">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Thought Leadership</div>
+                <h2 class="section-title">AI <span class="gradient-text">Insights</span> &amp; Analysis</h2>
+                <p class="section-subtitle">Research-informed perspectives on the trends shaping AI adoption, governance, and professional practice</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="insight-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="strategy">Strategy</button>
+                <button class="filter-btn" data-filter="tools">Tools &amp; Workflows</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="governance">Governance</button>
+                <button class="filter-btn" data-filter="career">Career</button>
+            </div>
+
+            <div class="insights-grid" id="insightsGrid">
+
+                <!-- Insight 1 -->
+                <article class="insight-card" data-category="strategy">
+                    <div class="insight-header">
+                        <span class="insight-category">Strategy</span>
+                        <span class="insight-read">5 min read</span>
+                    </div>
+                    <h3>The Black Box Conundrum: Why Better AI Is Harder to Trust</h3>
+                    <p>As LLMs grow more capable, their reasoning becomes less transparent. GPT-4o scores 82% on MMLU — but that means nearly 1 in 5 complex responses could be wrong. Wrapped in eloquent prose, those errors become invisible. The paradox every enterprise buyer must understand.</p>
+                    <div class="insight-tags">
+                        <span class="tag">Enterprise AI</span>
+                        <span class="tag">Transparency</span>
+                        <span class="tag">Governance</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 2 -->
+                <article class="insight-card" data-category="tools">
+                    <div class="insight-header">
+                        <span class="insight-category">Tools</span>
+                        <span class="insight-read">4 min read</span>
+                    </div>
+                    <h3>RAG Boosted Accuracy from 65% to 88.6% — Here's Why That Changes Everything</h3>
+                    <p>RAG-enhanced GPT-3.5 outperformed base GPT-4 on domain-specific engineering tests. The improvement came from architecture, not scale — with profound implications for every enterprise AI build-vs-buy decision.</p>
+                    <div class="insight-tags">
+                        <span class="tag">RAG</span>
+                        <span class="tag">Enterprise</span>
+                        <span class="tag">Architecture</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 3 -->
+                <article class="insight-card" data-category="education">
+                    <div class="insight-header">
+                        <span class="insight-category">Education</span>
+                        <span class="insight-read">5 min read</span>
+                    </div>
+                    <h3>89.5% Know About AI. Only 4.7% Use It Daily. The Gap Reveals Everything.</h3>
+                    <p>The most revealing statistic in AI education isn't about what technology can do — it's about what institutions have failed to enable. Institutional ambiguity, pedagogical misalignment, and the trust deficit created by the Black Box Conundrum are structural barriers to adoption.</p>
+                    <div class="insight-tags">
+                        <span class="tag">AI Literacy</span>
+                        <span class="tag">Adoption Gap</span>
+                        <span class="tag">Higher Ed</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 4 -->
+                <article class="insight-card" data-category="governance">
+                    <div class="insight-header">
+                        <span class="insight-category">Governance</span>
+                        <span class="insight-read">6 min read</span>
+                    </div>
+                    <h3>The Quality–Scalability–Ethics Trilemma Every AI Leader Must Face</h3>
+                    <p>Any AI strategy promising to maximize quality, scalability, AND ethics simultaneously should be treated with skepticism. The Trilemma isn't a bug — it's a structural feature of deploying probabilistic systems in complex social environments.</p>
+                    <div class="insight-tags">
+                        <span class="tag">AI Ethics</span>
+                        <span class="tag">Strategy</span>
+                        <span class="tag">Trade-offs</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 5 -->
+                <article class="insight-card" data-category="strategy">
+                    <div class="insight-header">
+                        <span class="insight-category">Strategy</span>
+                        <span class="insight-read">5 min read</span>
+                    </div>
+                    <h3>Dynamic Validity: Why One-Time AI Validation Is No Longer Enough</h3>
+                    <p>A model validated in March may produce systematically different results in September — not because the model changed, but because the world around it did. Dynamic Validity reframes governance from "Was this model validated?" to "Is this model currently valid?"</p>
+                    <div class="insight-tags">
+                        <span class="tag">Validation</span>
+                        <span class="tag">Risk</span>
+                        <span class="tag">Governance</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 6 -->
+                <article class="insight-card" data-category="tools">
+                    <div class="insight-header">
+                        <span class="insight-category">Tools</span>
+                        <span class="insight-read">4 min read</span>
+                    </div>
+                    <h3>The CRITIC Prompt Framework: A System for Consistently Better AI Outputs</h3>
+                    <p>Context, Role, Intent, Tone, Iterate, Check — a six-step method refined through hundreds of AI interactions that consistently produces outputs 3-5x better than unprompted requests. Steal this framework.</p>
+                    <div class="insight-tags">
+                        <span class="tag">Productivity</span>
+                        <span class="tag">Prompting</span>
+                        <span class="tag">Frameworks</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 7 -->
+                <article class="insight-card" data-category="governance">
+                    <div class="insight-header">
+                        <span class="insight-category">Governance</span>
+                        <span class="insight-read">6 min read</span>
+                    </div>
+                    <h3>Agentic AI Is Coming — and Current Governance Can't Handle It</h3>
+                    <p>AI agents don't just respond. They ACT — decomposing goals, planning execution, and taking autonomous action. The accountability, cascading opacity, and emergent behavior challenges they introduce require entirely new governance frameworks.</p>
+                    <div class="insight-tags">
+                        <span class="tag">Agentic AI</span>
+                        <span class="tag">Accountability</span>
+                        <span class="tag">Future</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 8 -->
+                <article class="insight-card" data-category="career">
+                    <div class="insight-header">
+                        <span class="insight-category">Career</span>
+                        <span class="insight-read">4 min read</span>
+                    </div>
+                    <h3>Don't Become an AI Specialist. Become a Specialist Who Uses AI.</h3>
+                    <p>Domain expertise is your moat. AI fluency is the multiplier. The intersection is where the richest opportunities live. The world doesn't need more generic "AI people" — it needs domain experts who can bridge capability and need.</p>
+                    <div class="insight-tags">
+                        <span class="tag">Career Strategy</span>
+                        <span class="tag">Expertise</span>
+                        <span class="tag">Growth</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 9 -->
+                <article class="insight-card" data-category="strategy">
+                    <div class="insight-header">
+                        <span class="insight-category">Strategy</span>
+                        <span class="insight-read">5 min read</span>
+                    </div>
+                    <h3>The Ethical-Technical Co-Evolution Imperative</h3>
+                    <p>The industry's "build first, govern later" approach is structurally broken. Technical decisions ARE ethical decisions. Ethical failures CREATE technical debt. The most effective AI solutions are simultaneously ethical solutions.</p>
+                    <div class="insight-tags">
+                        <span class="tag">Ethics</span>
+                        <span class="tag">Engineering</span>
+                        <span class="tag">Leadership</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 10 -->
+                <article class="insight-card" data-category="education">
+                    <div class="insight-header">
+                        <span class="insight-category">Education</span>
+                        <span class="insight-read">5 min read</span>
+                    </div>
+                    <h3>The Augmented Measurement Framework: AI as Partner, Not Replacement</h3>
+                    <p>While others debate whether AI should replace teachers, the AMF provides a third path — principled integration built on transparent, continuously validated human-AI collaboration. Four principles for making it real.</p>
+                    <div class="insight-tags">
+                        <span class="tag">AMF</span>
+                        <span class="tag">Assessment</span>
+                        <span class="tag">EdTech</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 11 -->
+                <article class="insight-card" data-category="tools">
+                    <div class="insight-header">
+                        <span class="insight-category">Tools</span>
+                        <span class="insight-read">4 min read</span>
+                    </div>
+                    <h3>From GPT-3.5 to o1: What the Real Trajectory Predicts</h3>
+                    <p>The rate of improvement on domain-specific tasks is decelerating even as capabilities expand. The data points to specialization — not AGI. The value-creation frontier is shifting from model scale to application-layer domain expertise.</p>
+                    <div class="insight-tags">
+                        <span class="tag">GPT</span>
+                        <span class="tag">Benchmarks</span>
+                        <span class="tag">Trends</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Insight 12 -->
+                <article class="insight-card" data-category="career">
+                    <div class="insight-header">
+                        <span class="insight-category">Career</span>
+                        <span class="insight-read">4 min read</span>
+                    </div>
+                    <h3>Collaborators vs. Delegators: The Split Defining AI-Era Careers</h3>
+                    <p>Delegators hand off tasks and accept first outputs. Collaborators iterate 3-5 rounds, maintaining ownership. The gap between these groups will define career trajectories for the next decade. Which type are you?</p>
+                    <div class="insight-tags">
+                        <span class="tag">Careers</span>
+                        <span class="tag">Collaboration</span>
+                        <span class="tag">Workflow</span>
+                    </div>
+                    <div class="insight-footer">
+                        <div class="insight-author">
+                            <div class="author-avatar">TF</div>
+                            <div>
+                                <strong>Taiwo Feyijimi</strong>
+                                <span>AI Researcher</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Impact Section -->
+    <section class="section projects reveal" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">Portfolio</div>
+                <h2 class="section-title">Applied <span class="gradient-text">Impact</span></h2>
+                <p class="section-subtitle">From research papers to production-grade systems — bridging theory and practice</p>
+            </div>
+
+            <div class="projects-showcase">
+                <!-- HiRAFE Project Showcase -->
+                <div class="project-feature">
+                    <div class="project-visual">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="terminal-title">hirafe_pipeline.py</span>
+                            </div>
+                            <div class="terminal-body">
+                                <pre><code><span class="code-comment"># HiRAFE — Cummins Demand Forecasting</span>
+<span class="code-keyword">from</span> hirafe <span class="code-keyword">import</span> pipeline
+
+<span class="code-comment"># Process 1.97M records across 70K+ SKUs</span>
+results = pipeline.run(
+    data_dir=<span class="code-string">"./data"</span>,
+    divisions=[<span class="code-string">"A"</span>, <span class="code-string">"B"</span>, <span class="code-string">"C"</span>],
+    features=<span class="code-number">45</span>,
+    ensemble=<span class="code-string">"two_tier_stacking"</span>
+)
+
+<span class="code-comment"># Division B: wMAPE = 4.9%, R² = 0.9978</span>
+print(results.summary())</code></pre>
+                            </div>
+                        </div>
+                        <div class="project-metrics-bar">
+                            <div class="pm-item">
+                                <span class="pm-label">Division A</span>
+                                <div class="pm-bar"><div class="pm-fill" data-width="94%"></div></div>
+                                <span class="pm-value">wMAPE 6.0%</span>
+                            </div>
+                            <div class="pm-item">
+                                <span class="pm-label">Division B</span>
+                                <div class="pm-bar"><div class="pm-fill best" data-width="95.1%"></div></div>
+                                <span class="pm-value">wMAPE 4.9%</span>
+                            </div>
+                            <div class="pm-item">
+                                <span class="pm-label">Division C</span>
+                                <div class="pm-bar"><div class="pm-fill" data-width="92.7%"></div></div>
+                                <span class="pm-value">wMAPE 7.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-badge">Featured Project</div>
+                        <h3>HiRAFE: Enterprise Demand Forecasting</h3>
+                        <p>
+                            A novel end-to-end ML pipeline for Cummins aftermarket parts demand forecasting.
+                            Processes 1.97 million records across 70,000+ SKUs, achieving R² &gt; 0.99
+                            with a two-tier stacking ensemble featuring Demand-Regime-Adaptive Sample Weighting.
+                        </p>
+                        <div class="tech-stack">
+                            <span class="tech">Python</span>
+                            <span class="tech">XGBoost</span>
+                            <span class="tech">LightGBM</span>
+                            <span class="tech">scikit-learn</span>
+                            <span class="tech">pandas</span>
+                            <span class="tech">NumPy</span>
+                        </div>
+                        <a href="https://github.com/tiamole/cummins-demand-forecasting" target="_blank" class="btn btn-primary">
+                            <i class="fab fa-github"></i> View Repository
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Concepts / Frameworks -->
+            <div class="concepts-grid">
+                <h3 class="concepts-title">Original Conceptual Frameworks</h3>
+                <div class="concept-cards">
+                    <div class="concept-card">
+                        <div class="concept-icon">&#9651;</div>
+                        <h4>Quality–Scalability–Ethics Trilemma</h4>
+                        <p>Organizations cannot simultaneously maximize AI quality, scalability, and ethical governance. The framework reveals structural trade-offs hiding in every AI deployment decision.</p>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-icon">&#10697;</div>
+                        <h4>Black Box Conundrum</h4>
+                        <p>The paradox that more capable AI models are simultaneously less explainable — undermining the trust infrastructure required for enterprise deployment.</p>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-icon">&#8644;</div>
+                        <h4>Human–LLM Cognitive Symbiosis</h4>
+                        <p>A design principle for AI integration where systems augment human cognitive workflows rather than replacing them — producing outcomes neither achieves alone.</p>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-icon">&#8734;</div>
+                        <h4>Ethical-Technical Co-Evolution</h4>
+                        <p>Building better AI and governing it responsibly are the same activity. Ethics and engineering must advance in lockstep, not sequentially.</p>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-icon">&#9854;</div>
+                        <h4>Dynamic Validity</h4>
+                        <p>Continuous, real-time validity monitoring replaces one-time validation — because the worlds AI operates in change even when the models don't.</p>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-icon">&#9878;</div>
+                        <h4>Augmented Measurement Framework</h4>
+                        <p>Four-principle model for human-AI collaboration in assessment: Reciprocal Co-creation, Continuous Validity, Explainable Augmentation, Pedagogical Resonance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact reveal" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-content">
+                    <div class="section-label">Connect</div>
+                    <h2 class="section-title">Let's Build the Future <br>of <span class="gradient-text">Human-AI Collaboration</span></h2>
+                    <p class="contact-text">
+                        I'm open to research collaborations, speaking engagements, consulting partnerships,
+                        and conversations with leaders who believe AI should augment human expertise — not replace it.
+                    </p>
+                    <div class="contact-channels">
+                        <a href="https://www.linkedin.com/in/taiwo-feyijimi" target="_blank" class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <div>
+                                <strong>LinkedIn</strong>
+                                <span>Connect &amp; follow for weekly AI insights</span>
+                            </div>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://tiamole.github.io" target="_blank" class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                            <div>
+                                <strong>Online CV &amp; Portfolio</strong>
+                                <span>Full academic &amp; professional profile</span>
+                            </div>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="https://github.com/tiamole" target="_blank" class="contact-item">
+                            <div class="contact-icon"><i class="fab fa-github"></i></div>
+                            <div>
+                                <strong>GitHub</strong>
+                                <span>Open-source projects &amp; code</span>
+                            </div>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="mailto:taiwo.feyijimi@uga.edu" class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>taiwo.feyijimi@uga.edu</span>
+                            </div>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-visual">
+                    <div class="cta-card">
+                        <div class="cta-icon">&#9733;</div>
+                        <h3>For Investors &amp; Partners</h3>
+                        <p>
+                            Interested in the commercial applications of my research frameworks?
+                            The Quality–Scalability–Ethics Trilemma, Dynamic Validity, and AMF have
+                            direct enterprise applicability across industries.
+                        </p>
+                        <a href="mailto:taiwo.feyijimi@uga.edu?subject=Partnership%20Inquiry" class="btn btn-primary">
+                            <i class="fas fa-handshake"></i> Discuss Opportunities
+                        </a>
+                    </div>
+                    <div class="cta-card">
+                        <div class="cta-icon">&#127891;</div>
+                        <h3>For Academic Collaborators</h3>
+                        <p>
+                            Looking for research partnerships in AI-augmented education, human-AI
+                            collaboration frameworks, or applied ML for industry problems?
+                        </p>
+                        <a href="mailto:taiwo.feyijimi@uga.edu?subject=Research%20Collaboration" class="btn btn-outline">
+                            <i class="fas fa-flask"></i> Propose Collaboration
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-icon">⬡</span>
+                        <span class="logo-text">AI <strong>Frontiers</strong></span>
+                    </a>
+                    <p>Research-backed insights at the intersection of AI, engineering education, and human expertise.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Explore</h4>
+                        <a href="#about">About</a>
+                        <a href="#research">Research</a>
+                        <a href="#insights">Insights</a>
+                        <a href="#projects">Projects</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="https://www.linkedin.com/in/taiwo-feyijimi" target="_blank">LinkedIn</a>
+                        <a href="https://github.com/tiamole" target="_blank">GitHub</a>
+                        <a href="https://tiamole.github.io" target="_blank">Online CV</a>
+                        <a href="mailto:taiwo.feyijimi@uga.edu">Email</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Research</h4>
+                        <a href="#research">ChatGPT Review</a>
+                        <a href="#research">AMF Framework</a>
+                        <a href="https://github.com/tiamole/cummins-demand-forecasting" target="_blank">HiRAFE Pipeline</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Taiwo Feyijimi. All rights reserved. | University of Georgia</p>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/taiwo-feyijimi" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/tiamole" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:taiwo.feyijimi@uga.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
